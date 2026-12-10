@@ -15,7 +15,7 @@ import Footer from "./components/Footer";
 
 export const metadata = {
   title: "NOGTECH Training Institute",
-  description:"Nogtech is site design for users to view information.",
+  description: "Nogtech is site design for users to view information.",
 };
 
 export default function RootLayout({ children }) {
@@ -25,10 +25,10 @@ export default function RootLayout({ children }) {
       // className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <Navbar/>
+        <Navbar />
         {children}
-        <Footer/>
-        </body>
+        <Footer />
+      </body>
     </html>
   );
 }
